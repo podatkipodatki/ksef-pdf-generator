@@ -19,7 +19,7 @@ export default defineConfig(({ mode }) => {
       lib: {
         name: 'ksef-fe-invoice-converter',
         entry: path.resolve(import.meta.dirname, libRoot, 'index.ts'),
-        formats: ['es', 'umd'],
+        formats: ['es'],
       },
       rollupOptions: {
         external: [/\.spec\.ts$/, /\.test\.ts$/, 'src/app-private', 'src/app-public'],
